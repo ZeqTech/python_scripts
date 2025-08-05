@@ -1,6 +1,6 @@
 from pydantic import BaseModel, EmailStr, ConfigDict
 from pydantic.alias_generators import to_camel
-from datetime import datetime
+
 
 class BaseSchema(BaseModel):
     # convert userId -> user_id
